@@ -1,0 +1,65 @@
+'use client';
+import { aboutSection } from '@/lib/content/about';
+import { author } from '@/lib/content/portfolio';
+import { getId } from '@/lib/utils/helper';
+
+import { AuthorImage, Link, ListItem, Wrapper } from '@/components';
+
+import { getSectionAnimation } from '@/styles/animations';
+
+import { useEffect, useState } from 'react';
+
+const About = () => {
+  const { title, img, list } = aboutSection;
+  // To avoid hydration error
+  const [domLoaded, setDomLoaded] = useState(false);
+
+  useEffect(() => {
+    setDomLoaded(true);
+  }, []);
+
+  return domLoaded ? (
+    <Wrapper id="about" {...getSectionAnimation}>
+      <h2 className="heading-secondary">{title}</h2>
+      <main className="flex flex-col items-center gap-16 lg:items-start lg:flex-row">
+        <div className="space-y-4 lg:w-3/5">
+          <p>
+            Hello, I’m <span className="font-semibold">Nirmal GC</span>, currently pursuing a
+            <span className="font-semibold"> B.Sc. in Information Technology</span> at{' '}
+            <Link
+              href="https://infomaxcollege.edu.np/"
+              target="_blank"
+              className="text-accent"
+            >
+              Infomax College of IT and Management
+            </Link>
+            . I have a strong interest in creating responsive, user-friendly, and scalable digital solutions.
+          </p>
+
+          <p>
+            My technical expertise includes working with <span className="font-semibold">HTML, CSS, JavaScript, Java, Next.js,</span> and 
+            <span className="font-semibold"> React</span>. Currently, I am focused on enhancing my backend development skills to become a
+            proficient full-stack developer. My goal is to gain practical experience through impactful projects and
+            prepare for exciting opportunities in the tech industry.
+          </p>
+
+          {list && (
+            <>
+              <p className="font-medium">{list.title}</p>
+              <ul className="grid w-2/3 grid-cols-2 gap-1 text-sm">
+                {list.items.map((item) => (
+                  <ListItem key={getId()}>{item}</ListItem>
+                ))}
+              </ul>
+            </>
+          )}
+        </div>
+        <AuthorImage src={img} alt={author.name} />
+      </main>
+    </Wrapper>
+  ) : (
+    <></>
+  );
+};
+
+export default About;
