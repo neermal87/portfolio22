@@ -5,36 +5,29 @@
 @layer base {
   /* Color variables for future use */
   :root {
-    /* --color-bg: #fcfaf8; */
-    /* --color-accent: #14cf93; */
-    /* --color-accent: ##64ffda; */
-    /* --color-accent: #61dafb); */
-    /* --color-text: #383838; */
-    /* --color-dark-2: #282828; */
-    /* --color-dark-3: #a2a2a2; */
-
-    /* Light Theme */
-    --color-bg: theme(colors.slate.50);
-    --color-bg-secondary: theme(colors.white);
-    --color-accent: theme(colors.sky.500);
-    --color-accent-light: theme(colors.sky.500/0.1);
-    --color-accent-torch: theme(colors.blue.700/0.15);
-    --color-text: theme(colors.slate.600);
-    --color-dark-1: theme(colors.slate.900);
-    --color-dark-2: theme(colors.slate.700);
-    --color-dark-3: theme(colors.slate.300);
+    /* Light Theme - Modern Slate & Indigo */
+    --color-bg: #f8fafc;
+    --color-bg-secondary: #ffffff;
+    --color-accent: #6366f1;
+    --color-accent-light: rgba(99, 102, 241, 0.08);
+    --color-accent-torch: rgba(99, 102, 241, 0.04);
+    --color-text: #475569;
+    --color-dark-1: #0f172a;
+    --color-dark-2: #1e293b;
+    --color-dark-3: #cbd5e1;
   }
 
-  /* Dark Theme */
+  /* Dark Theme - Sleek Cyberpunk Obsidian */
   .dark {
-    --color-bg: theme(colors.slate.900);
-    --color-bg-secondary: theme(colors.slate.800);
-    --color-accent: theme(colors.sky.400);
-    --color-accent-light: theme(colors.sky.400/0.1);
-    --color-text: theme(colors.slate.400);
-    --color-dark-1: theme(colors.slate.200);
-    --color-dark-2: theme(colors.slate.300);
-    --color-dark-3: theme(colors.slate.700);
+    --color-bg: #030712;
+    --color-bg-secondary: #0b0f19;
+    --color-accent: #818cf8;
+    --color-accent-light: rgba(129, 140, 248, 0.1);
+    --color-accent-torch: rgba(129, 140, 248, 0.05);
+    --color-text: #94a3b8;
+    --color-dark-1: #f8fafc;
+    --color-dark-2: #f1f5f9;
+    --color-dark-3: #1f2937;
   }
 
   @font-face {

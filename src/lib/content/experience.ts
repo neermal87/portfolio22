@@ -4,6 +4,19 @@ export const experienceSection: ExperienceSectionType = {
   title: "where i've worked",
   experiences: [
     {
+      company: 'Dynamatrix Solution',
+      companyUrl: 'https://dynamatrixsolution.live/',
+      role: 'CTO & MERN Developer',
+      started: 'aug 2025',
+      upto: 'present',
+      tasks: [
+        'Direct the technological vision and software development processes as CTO, coordinating cross-functional engineering teams to deliver custom websites, mobile apps, and enterprise software.',
+        'Architect and develop highly scalable web applications using the MERN stack (MongoDB, Express, React, Node.js) and Next.js/TypeScript.',
+        'Collaborate with global clients to gather product specifications, formulate architecture diagrams, and guide responsive UI/UX designs.',
+        'Maintain cloud server deployment pipelines (CI/CD), manage Git workspaces, and optimize application bundle loads for search engines (SEO).',
+      ],
+    },
+    {
       company: 'TukiSoft Pvt.Ltd',
       companyUrl: 'https://www.tukisoft.com.np/',
       role: 'frontend developer',

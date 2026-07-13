@@ -4,10 +4,10 @@ import { resumeFileName } from '@/lib/utils/config';
 export const heroSection: HeroSectionType = {
   subtitle: 'Hi, my name is',
   title: 'Nirmal GC.',
-  tagline: 'I create visually pleasing interfaces for the web.',
+  tagline: 'I build robust enterprise backends and modern web interfaces.',
   description:
-    "I'm a dedicated web developer with experience in building responsive and user-friendly applications using HTML, CSS, JavaScript, and Java. I have hands-on experience with modern frameworks like Next.js and React, focusing on creating seamless and efficient digital solutions.",
-  specialText: 'Currently available for freelance',
+    "I'm a Full-Stack Software Engineer specializing in building secure, high-performance enterprise Java backends and scalable MERN applications. With a focus on Next.js, React, Spring Boot, and database design, I engineer seamless end-to-end digital solutions from concept to deployment.",
+  specialText: 'Currently available for freelance & full-time opportunities',
   cta: {
     title: 'see my resume',
     url: `/${resumeFileName}`,

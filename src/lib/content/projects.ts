@@ -6,6 +6,24 @@ export const projectsSection: ProjectsSectionType = {
   projects: [
     {
       id: getId(),
+      name: 'Skillhub Academy Desktop App',
+      url: '#',
+      repo: '#',
+      img: '/skillhub.jpg',
+      year: 2024,
+      tags: ['Java', 'Swing', 'JavaFX', 'OOP'],
+    },
+    {
+      id: getId(),
+      name: 'Kaamsansar',
+      url: 'https://kaamsansar.com/',
+      repo: '#',
+      img: '/kaamsansar.jpg',
+      year: 2024,
+      tags: ['HTML5', 'CSS3', 'JavaScript', 'Bootstrap'],
+    },
+    {
+      id: getId(),
       name: 'LB Tourism',
       url: 'https://meek-brioche-9a9253.netlify.app/',
       repo: 'https://github.com/neermal87/LBTourism',
@@ -13,7 +31,6 @@ export const projectsSection: ProjectsSectionType = {
       year: 2023,
       tags: ['HTML', 'CSS', 'Javascript'],
     },
-
     {
       id: getId(),
       name: 'Simple Brick game',

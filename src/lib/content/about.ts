@@ -7,12 +7,13 @@ export const aboutSection: AboutSectionType = {
   list: {
     title: 'Here are a few technologies I’ve been working with recently:',
     items: [
-      'NextJs',
-      'Typescript',
-      'CSS Animations',
-      'Java',
-      'JavaScript',
+      'Java & Spring Boot',
+      'Next.js & React.js',
+      'TypeScript & Node.js',
+      'Express & MongoDB',
+      'PostgreSQL & MySQL',
+      'TailwindCSS & Framer Motion',
     ],
   },
-  img: '/nirmal.jpg',
+  img: '/nirmal.JPG', // Set to the correctly cased filename from the public directory
 };

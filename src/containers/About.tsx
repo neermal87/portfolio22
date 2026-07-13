@@ -24,8 +24,8 @@ const About = () => {
       <main className="flex flex-col items-center gap-16 lg:items-start lg:flex-row">
         <div className="space-y-4 lg:w-3/5">
           <p>
-            Hello, I’m <span className="font-semibold">Nirmal GC</span>, currently pursuing a
-            <span className="font-semibold"> B.Sc. in Information Technology</span> at{' '}
+            Hello, I’m <span className="font-semibold">Nirmal GC</span>, a passionate Full-Stack Software Engineer. I recently graduated with a{' '}
+            <span className="font-semibold"> B.Sc. in Information Technology</span> from{' '}
             <Link
               href="https://infomaxcollege.edu.np/"
               target="_blank"
@@ -33,14 +33,14 @@ const About = () => {
             >
               Infomax College of IT and Management
             </Link>
-            . I have a strong interest in creating responsive, user-friendly, and scalable digital solutions.
+            . I have a strong commitment to building clean, secure, and highly optimized digital solutions.
           </p>
 
           <p>
-            My technical expertise includes working with <span className="font-semibold">HTML, CSS, JavaScript, Java, Next.js,</span> and 
-            <span className="font-semibold"> React</span>. Currently, I am focused on enhancing my backend development skills to become a
-            proficient full-stack developer. My goal is to gain practical experience through impactful projects and
-            prepare for exciting opportunities in the tech industry.
+            My technical expertise lies in building responsive, feature-rich web applications with the{' '}
+            <span className="font-semibold">MERN stack</span> (MongoDB, Express, React, Node) and{' '}
+            <span className="font-semibold">Next.js/TypeScript</span>, alongside developing robust, database-driven enterprise backends using{' '}
+            <span className="font-semibold">Java and Spring Boot</span>. I focus on writing clean code, designing clean API architectures, and crafting responsive user interfaces.
           </p>
 
           {list && (

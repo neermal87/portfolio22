@@ -23,7 +23,7 @@ const Hero = () => {
   return (
     <Wrapper
       id="hero"
-      className="flex flex-col justify-center h-full min-h-screen gap-6 mt-12 xs:gap-7 xs:mt-0"
+      className="flex flex-col justify-center h-full min-h-[70vh] gap-6 mt-12 xs:gap-7 xs:mt-0"
     >
       <motion.p
         variants={slideUp({ delay: getAnimationDelay(0) })}

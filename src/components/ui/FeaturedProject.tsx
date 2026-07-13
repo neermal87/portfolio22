@@ -78,7 +78,10 @@ const FeaturedProject = ({
             </h2>
           </div>
 
-          <div className="rounded-sm lg:bg-bg-secondary lg:shadow-lg lg:p-5">
+          <div
+            className="rounded-lg lg:bg-bg-secondary lg:shadow-lg"
+            style={{ padding: '2rem' }}
+          >
             <div
               className={cn(
                 'lg:max-w-sm text-dark-1 lg:text-inherit text-sm lg:text-base',
@@ -106,27 +109,31 @@ const FeaturedProject = ({
             ))}
           </p>
 
-          {repo && (
+          {(repo || url) && (
             <div
               className={cn(
                 'flex lg:justify-end items-center gap-3',
                 align === 'left' && 'lg:justify-start'
               )}
             >
-              <a
-                href={repo}
-                className="block duration-200 hover:text-accent"
-                target="_blank"
-              >
-                <Icon icon="tabler:brand-github" width={22} height={22} />
-              </a>
-              <a
-                href={url}
-                className="block duration-200 hover:text-accent"
-                target="_blank"
-              >
-                <Icon icon="ci:external-link" width={24} height={24} />
-              </a>
+              {repo && (
+                <a
+                  href={repo}
+                  className="block duration-200 hover:text-accent"
+                  target="_blank"
+                >
+                  <Icon icon="tabler:brand-github" width={22} height={22} />
+                </a>
+              )}
+              {url && (
+                <a
+                  href={url}
+                  className="block duration-200 hover:text-accent"
+                  target="_blank"
+                >
+                  <Icon icon="ci:external-link" width={24} height={24} />
+                </a>
+              )}
             </div>
           )}
         </div>
@@ -157,7 +164,7 @@ const FeaturedProject = ({
           />
         </header>
 
-        <div className={cn('bg-bg-secondary p-5 space-y-2')}>
+        <div className={cn('bg-bg-secondary p-6 space-y-2')}>
           <div>
             {/* <div className="font-mono text-accent capitalize text-xs lg:mb-2.5">
               featured project
@@ -196,27 +203,31 @@ const FeaturedProject = ({
             ))}
           </p>
 
-          {repo && (
+          {(repo || url) && (
             <div
               className={cn(
                 'flex lg:justify-end items-center gap-3',
                 align === 'left' && 'lg:justify-start'
               )}
             >
-              <a
-                href={repo}
-                className="block duration-200 hover:text-accent"
-                target="_blank"
-              >
-                <Icon icon="tabler:brand-github" width={22} height={22} />
-              </a>
-              <a
-                href={url}
-                className="block duration-200 hover:text-accent"
-                target="_blank"
-              >
-                <Icon icon="ci:external-link" width={24} height={24} />
-              </a>
+              {repo && (
+                <a
+                  href={repo}
+                  className="block duration-200 hover:text-accent"
+                  target="_blank"
+                >
+                  <Icon icon="tabler:brand-github" width={22} height={22} />
+                </a>
+              )}
+              {url && (
+                <a
+                  href={url}
+                  className="block duration-200 hover:text-accent"
+                  target="_blank"
+                >
+                  <Icon icon="ci:external-link" width={24} height={24} />
+                </a>
+              )}
             </div>
           )}
         </div>

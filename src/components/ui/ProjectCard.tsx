@@ -31,7 +31,7 @@ const ProjectCard = ({
           if ((e.target as HTMLElement).closest('a')) return;
           window.open(url);
         }}
-        className="block w-full overflow-hidden transition-all duration-200 rounded-md shadow-xl group bg-bg-secondary dark:shadow-2xl"
+        className="block w-full overflow-hidden transition-all duration-300 rounded-lg shadow-xl group bg-bg-secondary hover:shadow-2xl border border-dark-3/10 hover:border-accent/30 dark:border-dark-3/20 dark:hover:border-accent/40 transform hover:-translate-y-1.5"
       >
         <div className="overflow-hidden h-[200px]">
           <Image
